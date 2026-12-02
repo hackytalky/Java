@@ -13,7 +13,7 @@ class Fan{
 		
 	}
 	
-	
+
 	public int getSpeed() {
 		return speed;
 	}
