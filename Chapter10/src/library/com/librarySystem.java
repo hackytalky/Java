@@ -27,11 +27,6 @@ class Accounts {
 		System.out.printf("%-10d %12.2f%n",accountNumber, balance);
 	}
 	
-	
-	
-	
-	
-	
 
 	
 	
