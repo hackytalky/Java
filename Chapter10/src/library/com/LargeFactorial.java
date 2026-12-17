@@ -13,7 +13,7 @@ public class LargeFactorial {
 			
 			int n = input.nextInt();
 			System.out.println(n + "! is \n" + factorial(n));
-			
+			input.close();
 	}
 	
 	public static BigInteger factorial(long n) {
