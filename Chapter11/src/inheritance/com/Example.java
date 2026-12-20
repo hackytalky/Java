@@ -110,6 +110,7 @@ public class Example {
 				break;
 				
 			}
+			input.close();
 		}
 		
 		
