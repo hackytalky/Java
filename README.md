@@ -16,7 +16,7 @@ A documented journey of learning Java through *Introduction to Java Programming 
 
 ### Part II: Object-Oriented Programming
 - [/] Chapter 9: Objects and Classes
-- [ ] Chapter 10: Object-Oriented Thinking
+- [/] Chapter 10: Object-Oriented Thinking
 - [ ] Chapter 11: Inheritance and Polymorphism
 - [ ] Chapter 12: Exception Handling and Text I/O
 - [ ] Chapter 13: Abstract Classes and Interfaces
