@@ -25,16 +25,16 @@ public class ProgrammingExercise3 {
 		System.out.println("6. Exit");
 	}
 	
-	public static void showDetails( int id) {
+	public static void showDetails( int index) {
 		
-		System.out.println(acc.toString());
-		System.out.println("Account Details:  ");
-		System.out.println("Account ID : " + acc.get(id).getId());
-		System.out.println("Account  Name: " + acc.get(id).getName());
-		System.out.println("Balance: " + acc.get(id).getBalance());
-		System.out.println("Monthly Interest Rate:  " + acc.get(id).getMonthlyInterestRate());
-		System.out.println("Monthly Interest: :  " + acc.get(id).getMonthlyInterest());
-		System.out.println("Annual Interest Balance:  " + acc.get(id).getTotalAnnualMoney());
+		 System.out.println("Account Details:");
+		    System.out.println(acc.get(index).toString());
+		    System.out.println("Monthly Interest Rate: " +
+		        acc.get(index).getMonthlyInterestRate());
+		    System.out.println("Monthly Interest: " +
+		        acc.get(index).getMonthlyInterest());
+		    System.out.println("Annual Interest: " +
+		        acc.get(index).getTotalAnnualMoney());
 		
 	}
 	public static void main(String[] args) {
@@ -196,10 +196,14 @@ class Account {
 		return balance  * getMonthlyInterestRate();
 	}
 	public double getTotalAnnualMoney() {
-		return (balance + getMonthlyInterest()) * 12;
+		 return balance + (balance * getAnnualInterest());
 	}
+	@Override
 	public String toString() {
-		return "Date Created: " + getDate();
+		 return "Account ID: " + id +
+		           "\nName: " + name +
+		           "\nBalance: " + balance +
+		           "\nDate Created: " + dateCreated;
 	}
 	public void  getWithdraw(double amount) {
 		if(amount > 0 && amount <= balance) {
