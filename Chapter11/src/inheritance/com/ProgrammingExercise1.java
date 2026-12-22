@@ -19,6 +19,7 @@ public class ProgrammingExercise1 {
 		
 		System.out.println("The maximum number of the arraylist is: " + results);
 		
+		input.close();
 	}
 	public static Integer max(ArrayList <Integer> list) {
 		

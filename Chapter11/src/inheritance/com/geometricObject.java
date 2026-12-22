@@ -63,8 +63,9 @@ class Circle extends Object {
 	}
 	
 	public Circle(double radius, String color, boolean filled) {
-		this.radius = radius;
 		super(color, filled);
+		this.radius = radius;
+	
 		
 	}
 	public double getRadius() {
@@ -99,9 +100,10 @@ class Rectangle extends Object{
 	}
 	
 	public Rectangle(double width, double height, String color, boolean filled) {
+		super(color, filled);
 		this.width = width;
 		this.height = height;
-		super(color, filled);
+		//super(color, filled);
 	}
 	public double getWidth() {
 		return width;
